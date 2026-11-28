@@ -1,0 +1,210 @@
+{
+  "name": "fed-economic-projections",
+  "title": "Federal Reserve FOMC Summary of Economic Projections, 2007-2026 (including the dot plot)",
+  "description": "Every Summary of Economic Projections (SEP) published by the Federal Reserve's Federal Open Market Committee (FOMC), from October 2007 to September 2026 (76 releases). Two tables: the median (from September 2015), central tendency and range of participants' projections for real GDP growth, the unemployment rate, PCE inflation, core PCE inflation and (from September 2015) the federal funds rate, by projection year and longer run; and the 'dot plot', the number of participants projecting each federal funds rate level for each year (January 2012 on). All values are percent.",
+  "status": "structured",
+  "version": "2026.9.0",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain (Board of Governors of the Federal Reserve System). Board website policy: \"Unless otherwise indicated, information on Board's website is in the public domain and may be copied and distributed without permission. Please cite to the Board as the source of the information.\"",
+      "path": "https://www.federalreserve.gov/disclaimer.htm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Board of Governors of the Federal Reserve System - FOMC Summary of Economic Projections, projection materials (accessible versions), 2012-2026",
+      "path": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "title": "Board of Governors of the Federal Reserve System - FOMC minutes, Summary of Economic Projections addendum, 2007-2020",
+      "path": "https://www.federalreserve.gov/monetarypolicy/fomc_historical.htm"
+    },
+    {
+      "title": "Board of Governors of the Federal Reserve System - Summary of Economic Projections FAQs",
+      "path": "https://www.federalreserve.gov/monetarypolicy/fomc_projectionsfaqs.htm"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-09-16"
+  },
+  "resources": [
+    {
+      "path": "data/projections.csv",
+      "name": "projections",
+      "title": "SEP Table 1: median, central tendency and range of projections",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "sep_date",
+            "type": "date",
+            "description": "Date of the SEP: the last day of the FOMC meeting the projections were made for (the date the Board uses in its file names)."
+          },
+          {
+            "name": "variable",
+            "type": "string",
+            "description": "real_gdp_growth (percent change in real GDP, Q4 to Q4), unemployment_rate (average civilian unemployment rate in Q4), pce_inflation (percent change in the PCE price index, Q4 to Q4), core_pce_inflation (PCE excluding food and energy, Q4 to Q4), federal_funds_rate (midpoint of the appropriate target range, or appropriate target level, at the end of the year).",
+            "constraints": {
+              "enum": [
+                "real_gdp_growth",
+                "unemployment_rate",
+                "pce_inflation",
+                "core_pce_inflation",
+                "federal_funds_rate"
+              ]
+            }
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Projection year (e.g. 2026) or longer_run (the value participants expect the variable to converge to in the absence of further shocks). Longer-run projections start in January 2009; core PCE inflation has none."
+          },
+          {
+            "name": "median",
+            "type": "number",
+            "description": "Median of participants' projections, percent. Published from September 2015; empty before."
+          },
+          {
+            "name": "central_tendency_low",
+            "type": "number",
+            "description": "Low end of the central tendency (the range after excluding the three highest and three lowest projections), percent."
+          },
+          {
+            "name": "central_tendency_high",
+            "type": "number",
+            "description": "High end of the central tendency, percent."
+          },
+          {
+            "name": "range_low",
+            "type": "number",
+            "description": "Lowest projection of any participant, percent."
+          },
+          {
+            "name": "range_high",
+            "type": "number",
+            "description": "Highest projection of any participant, percent."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Page the row was taken from: minutes (the SEP addendum to the FOMC minutes, October 2007 to September 2020) or projection-materials (the accessible projection materials released on the meeting day, December 2020 on).",
+            "constraints": {
+              "enum": [
+                "minutes",
+                "projection-materials"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "sep_date",
+          "variable",
+          "period"
+        ]
+      }
+    },
+    {
+      "path": "data/dot-plot.csv",
+      "name": "dot-plot",
+      "title": "SEP dot plot: participants at each federal funds rate level",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "sep_date",
+            "type": "date",
+            "description": "Date of the SEP (last day of the FOMC meeting)."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Year (end of year) or longer_run."
+          },
+          {
+            "name": "rate",
+            "type": "number",
+            "description": "Federal funds rate, percent: each participant's appropriate midpoint of the target range or target level (from 2012 to mid-2015 the Board's chart shows the year-end target rounded to the nearest 1/4 percent). Only levels with at least one participant are listed."
+          },
+          {
+            "name": "participants",
+            "type": "integer",
+            "description": "Number of FOMC participants (Board members and Reserve Bank presidents) whose projection is at this level."
+          }
+        ],
+        "primaryKey": [
+          "sep_date",
+          "period",
+          "rate"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "funds-rate-path-chart",
+      "title": "How the median projection for the end-of-year federal funds rate moved, end-2022 and end-2023 (percent)",
+      "resources": [
+        "projections"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.variable == 'federal_funds_rate' && (datum.period == '2022' || datum.period == '2023')"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "point": true
+        },
+        "encoding": {
+          "x": {
+            "field": "sep_date",
+            "type": "temporal",
+            "axis": {
+              "title": "SEP date"
+            }
+          },
+          "y": {
+            "field": "median",
+            "type": "quantitative",
+            "axis": {
+              "title": "Median projection, percent"
+            }
+          },
+          "color": {
+            "field": "period",
+            "type": "nominal",
+            "title": "Year-end"
+          },
+          "tooltip": [
+            {
+              "field": "sep_date",
+              "type": "temporal"
+            },
+            {
+              "field": "period"
+            },
+            {
+              "field": "median"
+            },
+            {
+              "field": "range_low"
+            },
+            {
+              "field": "range_high"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

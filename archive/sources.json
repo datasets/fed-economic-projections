@@ -1,0 +1,1123 @@
+{
+  "retrieved": "2026-11-28",
+  "last_sep": "20260916",
+  "sep_dates": [
+    "20071031",
+    "20080130",
+    "20080430",
+    "20080625",
+    "20081029",
+    "20090128",
+    "20090429",
+    "20090624",
+    "20091104",
+    "20100127",
+    "20100428",
+    "20100623",
+    "20101103",
+    "20110126",
+    "20110427",
+    "20110622",
+    "20111102",
+    "20120125",
+    "20120425",
+    "20120620",
+    "20120913",
+    "20121212",
+    "20130320",
+    "20130619",
+    "20130918",
+    "20131218",
+    "20140319",
+    "20140618",
+    "20140917",
+    "20141217",
+    "20150318",
+    "20150617",
+    "20150917",
+    "20151216",
+    "20160316",
+    "20160615",
+    "20160921",
+    "20161214",
+    "20170315",
+    "20170614",
+    "20170920",
+    "20171213",
+    "20180321",
+    "20180613",
+    "20180926",
+    "20181219",
+    "20190320",
+    "20190619",
+    "20190918",
+    "20191211",
+    "20200610",
+    "20200916",
+    "20201216",
+    "20210317",
+    "20210616",
+    "20210922",
+    "20211215",
+    "20220316",
+    "20220615",
+    "20220921",
+    "20221214",
+    "20230322",
+    "20230614",
+    "20230920",
+    "20231213",
+    "20240320",
+    "20240612",
+    "20240918",
+    "20241218",
+    "20250319",
+    "20250618",
+    "20250917",
+    "20251210",
+    "20260318",
+    "20260617",
+    "20260916"
+  ],
+  "projection_pages": {
+    "20120125": "fomcprojtabl20120125.htm",
+    "20120425": "fomcprojtabl20120425.htm",
+    "20120620": "fomcprojtabl20120620.htm",
+    "20120913": "fomcprojtabl20120913.htm",
+    "20121212": "fomcprojtabl20121217.htm",
+    "20130320": "fomcprojtabl20130320.htm",
+    "20130619": "fomcprojtabl20130619.htm",
+    "20130918": "fomcprojtabl20130918.htm",
+    "20131218": "fomcprojtabl20131218.htm",
+    "20140319": "fomcprojtabl20140319.htm",
+    "20140618": "fomcprojtabl20140618.htm",
+    "20140917": "fomcprojtabl20140917.htm",
+    "20141217": "fomcprojtabl20141217.htm",
+    "20150318": "fomcprojtabl20150318.htm",
+    "20150617": "fomcprojtabl20150617.htm",
+    "20150917": "fomcprojtabl20150917.htm",
+    "20151216": "fomcprojtabl20151216.htm",
+    "20160316": "fomcprojtabl20160316.htm",
+    "20160615": "fomcprojtabl20160615.htm",
+    "20160921": "fomcprojtabl20160921.htm",
+    "20161214": "fomcprojtabl20161214.htm",
+    "20170315": "fomcprojtabl20170315.htm",
+    "20170614": "fomcprojtabl20170614.htm",
+    "20170920": "fomcprojtabl20170920.htm",
+    "20171213": "fomcprojtabl20171213.htm",
+    "20180321": "fomcprojtabl20180321.htm",
+    "20180613": "fomcprojtabl20180613.htm",
+    "20180926": "fomcprojtabl20180926.htm",
+    "20181219": "fomcprojtabl20181219.htm",
+    "20190320": "fomcprojtabl20190320.htm",
+    "20190619": "fomcprojtabl20190619.htm",
+    "20190918": "fomcprojtabl20190918.htm",
+    "20191211": "fomcprojtabl20191211.htm",
+    "20200610": "fomcprojtabl20200610.htm",
+    "20200916": "fomcprojtabl20200916.htm",
+    "20201216": "fomcprojtabl20201216.htm",
+    "20210317": "fomcprojtabl20210317.htm",
+    "20210616": "fomcprojtabl20210616.htm",
+    "20210922": "fomcprojtabl20210922.htm",
+    "20211215": "fomcprojtabl20211215.htm",
+    "20220316": "fomcprojtable20220316.htm",
+    "20220615": "fomcprojtabl20220615.htm",
+    "20220921": "fomcprojtabl20220921.htm",
+    "20221214": "fomcprojtabl20221214.htm",
+    "20230322": "fomcprojtabl20230322.htm",
+    "20230614": "fomcprojtabl20230614.htm",
+    "20230920": "fomcprojtabl20230920.htm",
+    "20231213": "fomcprojtabl20231213.htm",
+    "20240320": "fomcprojtabl20240320.htm",
+    "20240612": "fomcprojtabl20240612.htm",
+    "20240918": "fomcprojtabl20240918.htm",
+    "20241218": "fomcprojtabl20241218.htm",
+    "20250319": "fomcprojtabl20250319.htm",
+    "20250618": "fomcprojtabl20250618.htm",
+    "20250917": "fomcprojtabl20250917.htm",
+    "20251210": "fomcprojtabl20251210.htm",
+    "20260318": "fomcprojtabl20260318.htm",
+    "20260617": "fomcprojtabl20260617.htm",
+    "20260916": "fomcprojtabl20260916.htm"
+  },
+  "files": [
+    {
+      "file": "pages/disclaimer.htm",
+      "url": "https://www.federalreserve.gov/disclaimer.htm",
+      "bytes": 85306,
+      "sha256": "5c08d8917919462ae03b7040be5567b44cfa0d8301caaa29501dd221e5e22c66"
+    },
+    {
+      "file": "index/fomccalendars.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "bytes": 166359,
+      "sha256": "4e30167e96ef8691b178347e496983190aadd2308fe9537501ad826178545458"
+    },
+    {
+      "file": "index/fomchistorical2007.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2007.htm",
+      "bytes": 94955,
+      "sha256": "15ca8fa58392fe0225fa86ca0dc650f44428366eac856da427f3636db09536b0"
+    },
+    {
+      "file": "index/fomchistorical2008.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm",
+      "bytes": 100178,
+      "sha256": "7f43075f3b09dbd178eaaad28bd0720fca9a0d700e75d1bb0d6f2ab1ab9ad15d"
+    },
+    {
+      "file": "index/fomchistorical2009.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm",
+      "bytes": 98428,
+      "sha256": "9c2267e09d8a9f847d7419d8b26d2341d41efba0983d7360a321b99a7dfc8ccb"
+    },
+    {
+      "file": "index/fomchistorical2010.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm",
+      "bytes": 96396,
+      "sha256": "40d3b4366178741f869c2c0bb818867de7378e088b111efa203caac948faac17"
+    },
+    {
+      "file": "index/fomchistorical2011.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm",
+      "bytes": 98403,
+      "sha256": "81c8933fe72a6bbf695538e2d5a0ecfcdaec21fd5a935c2399a2d629d50a1b00"
+    },
+    {
+      "file": "index/fomchistorical2012.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm",
+      "bytes": 98324,
+      "sha256": "d7ec9c342d5e3e2cfc33ddc4ab82b334a5189f2152dc831b2366635c45bf110d"
+    },
+    {
+      "file": "index/fomchistorical2013.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm",
+      "bytes": 95985,
+      "sha256": "9660e175842a40573dff0499591c7b9cb7a5eb41c4c89833aa3ad6e893db9684"
+    },
+    {
+      "file": "index/fomchistorical2014.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm",
+      "bytes": 96265,
+      "sha256": "a5bfe1da3950c68e696f3b839fc7b8aefa5da3f8f13c3d794061aac8452d6d94"
+    },
+    {
+      "file": "index/fomchistorical2015.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm",
+      "bytes": 95417,
+      "sha256": "c18e17f7a95de2c51939017b5f1eb7efc20c362b87a77722ebd6a1e4f020a09d"
+    },
+    {
+      "file": "index/fomchistorical2016.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm",
+      "bytes": 96005,
+      "sha256": "93f3c3735d9f5ccb29468254982a32b610f0b831f07effcf5a2b7f7b1e3431a1"
+    },
+    {
+      "file": "index/fomchistorical2017.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm",
+      "bytes": 95376,
+      "sha256": "f06241155e328483ce94c6ce5bf1fe59c61a4e83c2ce6ca87963e9f24426d28d"
+    },
+    {
+      "file": "index/fomchistorical2018.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm",
+      "bytes": 95881,
+      "sha256": "402cab194d5175ec4fe71ff08a2bf920b14d459852fad7ca26d015846fba526d"
+    },
+    {
+      "file": "index/fomchistorical2019.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm",
+      "bytes": 97520,
+      "sha256": "2a56c3dc0d8399c1125fb1de267e09736f017df87efc056c31e2f6a8f7a48ffd"
+    },
+    {
+      "file": "index/fomchistorical2020.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "bytes": 98731,
+      "sha256": "1a49ff7b656cc37f84265dfd8e691f08450176437543b9a9545ae02ecd3bd790"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20071031ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20071031ep.htm",
+      "bytes": 32646,
+      "sha256": "cf73b22dae905c192a4d1d9564b41e37ab7dfafa08f416b2aa376f0449d1adb2"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20080130ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20080130ep.htm",
+      "bytes": 33210,
+      "sha256": "c4a1fa9d2c78aadd739c5cc89c62ef0c44f1262d3d02c90ceb3938c671a864b0"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20080430ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20080430ep.htm",
+      "bytes": 33892,
+      "sha256": "aa2fb656c949e83f622a03d83901b314d974011b8659eedcb612ff99cd6f371b"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20080625ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20080625ep.htm",
+      "bytes": 33611,
+      "sha256": "023f9478d507520f2a30bf1ee7804640a602aafe8b7d7ea7ce60d57c4fb318b7"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20081029ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20081029ep.htm",
+      "bytes": 33908,
+      "sha256": "74bf678b549bb81ce4d1380acfda9b495dc485b323ffe0039fa5291c3b3b1f5b"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20090128ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20090128ep.htm",
+      "bytes": 37000,
+      "sha256": "31f609c7274182187897d7d5ea6c7b2f329792a4af0a723e587d5ebc629fe23f"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20090429ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20090429ep.htm",
+      "bytes": 37574,
+      "sha256": "e39a7739301111554ee06884fadfe2630b9954d7ec450a21b6c35675f41ddc87"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20090624ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20090624ep.htm",
+      "bytes": 42132,
+      "sha256": "e3e69bb7774be3cc04ba8d1067fd7268c3896b8d40bd2ad82903adaacb3fd120"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20091104ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20091104ep.htm",
+      "bytes": 40948,
+      "sha256": "cde6998ac16e2ef7c0f5559ab1ef1364afb9fcd9402dd399d784b64b5af312d0"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20100127ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20100127ep.htm",
+      "bytes": 42151,
+      "sha256": "fec848c5e88910cd681293e28bebd54d185da3977057d67c106570996477f213"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20100428ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20100428ep.htm",
+      "bytes": 40345,
+      "sha256": "4f7e1b76b70c024888a4523e5bc19ee1e472ae80c463997906b489e30517c78f"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20100623ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20100623ep.htm",
+      "bytes": 41970,
+      "sha256": "fc7a25a9378f10f499065b9a6664f806d96521fc736acca40830bce7f2f15a76"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20101103ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20101103ep.htm",
+      "bytes": 43416,
+      "sha256": "b9dc748f10a8a3026bb397529b1bc009801b129bcc40f4ae515f68a7bd2da1ce"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20110126ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20110126ep.htm",
+      "bytes": 47675,
+      "sha256": "9c2e1c624dd989069644d8164587780e54a0795aee91345b1cc68da676ff7def"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20110427ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20110427ep.htm",
+      "bytes": 45114,
+      "sha256": "63dd944e3d67ef23ded192b76fa6e06afd7098d0e447cc7861d3e91262f8795d"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20110622ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20110622ep.htm",
+      "bytes": 44795,
+      "sha256": "4c8e2bba464274bebb84ded7981f06c10d66457a147be4eedc4645321753b538"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20111102ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20111102ep.htm",
+      "bytes": 49514,
+      "sha256": "b005887e20a419d9ce6c367644a47392651bfd10be995d63178e9097fa4f6046"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20120125ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20120125ep.htm",
+      "bytes": 125804,
+      "sha256": "b211890f55d24568d6251639765ea8f1e64a13bb387d62cd8e9a55a77ed3a7ec"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20120125.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20120125.htm",
+      "bytes": 82946,
+      "sha256": "faee7c38710e78fe4e22abd1101b9045f033e81a561c890f19597dde62d8dbc1"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20120125.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20120125.htm",
+      "bytes": 94245,
+      "sha256": "8cee24a8e83ea1ac2b9c86a6da8b90c648b8fed15b2e67ae3bcbafc3a786abcb"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20120425ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20120425ep.htm",
+      "bytes": 124457,
+      "sha256": "b20640f1e2deb1dadea6f528c7c3b77a2461451741f2d07e4bcd6c24a412e688"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20120425.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20120425.htm",
+      "bytes": 82730,
+      "sha256": "5b107ac3f0e24b02274fd65f9677c6e8da134d2432432d591d5db4212e5d7f07"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20120425.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20120425.htm",
+      "bytes": 94075,
+      "sha256": "5f516046400afa898dfcfde19ed9db937de3e2b580d3fe3804a225fe9ed23579"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20120620ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20120620ep.htm",
+      "bytes": 117160,
+      "sha256": "284710f19df26d20b18b26743529f78f0932e3ecd3782a43f4319718bed7e877"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20120620.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20120620.htm",
+      "bytes": 82725,
+      "sha256": "ee9a1092136f0af426fdeed4bddc1311b547b063b4db35fb888c7d8db6238c9e"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20120620.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20120620.htm",
+      "bytes": 94023,
+      "sha256": "e382b94d45a91ddd87631698271e7e85e5c0dc410279dcbad1c866ed5feb4d10"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20120913ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20120913ep.htm",
+      "bytes": 117765,
+      "sha256": "e577230542a7315dbae94476f7873d08e33ad01a68a995acf2aebb4f35a33e76"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20120913.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20120913.htm",
+      "bytes": 82875,
+      "sha256": "09db4dc422ddbb30c1dd76701e80c9d8e588aef558dd21727c31e66bb5516eab"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20120913.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20120913.htm",
+      "bytes": 95626,
+      "sha256": "ba9b3d17bcd429b7be204f0db4fd7b180be23c00befd6a75feb968ea5a23ddfa"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20121212ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20121212ep.htm",
+      "bytes": 118102,
+      "sha256": "4591d33bd01e741992e2194d7856f9694d89964daff64255660fd5e791ac24e5"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20121212.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20121212.htm",
+      "bytes": 82752,
+      "sha256": "087f40c47236e86e8248e5ff5daa7048f780483e53ce2adfe6002432800204c5"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20121212.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20121217.htm",
+      "bytes": 95588,
+      "sha256": "0803cf1e8a465aab446aeddb33fefbacb5d2f165e586ff935ef0c4cfa4d2c384"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20130320ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20130320ep.htm",
+      "bytes": 116069,
+      "sha256": "60b0ea145addaf44e3a668bed9c15b44ffa7513dbbed707c727d4692948fec5f"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20130320.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20130320.htm",
+      "bytes": 82728,
+      "sha256": "fb4afdbb1591f7fde0ccb7bdedee02427803c2b73d40e3ec61662db067c3ea07"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20130320.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20130320.htm",
+      "bytes": 104422,
+      "sha256": "9a893c8bce7a4664fab998ec3a230c5493c7c0612add9013f36bb759ff00cf41"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20130619ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20130619ep.htm",
+      "bytes": 114254,
+      "sha256": "c7b26f05ccc250caad7fe2f00309c04c640c81dabcb4f912598a35409d2ae3f6"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20130619.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20130619.htm",
+      "bytes": 82724,
+      "sha256": "a1e558d2a88a1f4605b67e6e4becca5a8e95de1dcc6eaa200e1b51d0ea7c5914"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20130619.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20130619.htm",
+      "bytes": 104482,
+      "sha256": "7a9838d8e78c16774aabd63e9593b9ee944ce4ffb6c706d7c66d813a8c7b462d"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20130918ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20130918ep.htm",
+      "bytes": 113993,
+      "sha256": "b6cc14060692c58053908dc4a52aa3363830c72a1e0c52e1e6d859bd7784a62a"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20130918.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20130918.htm",
+      "bytes": 82757,
+      "sha256": "cb56682207b9089e059d9f9d6674db6e967f1b8e4b870230bfec52c50d11ee5c"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20130918.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20130918.htm",
+      "bytes": 107182,
+      "sha256": "f31e96ab67e62a1f81987067123b601efd071f613e64cb65e6afc940c103aa2a"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20131218ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20131218ep.htm",
+      "bytes": 117059,
+      "sha256": "94d6706b376086a7af516d5379f195b35d0cf7c47e63d5fd5b0059d9a96c6893"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20131218.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20131218.htm",
+      "bytes": 82751,
+      "sha256": "c024bd6fb6e53defe9a2bc7d613a94f2a065cda5d1120270a35c827610f692e6"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20131218.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20131218.htm",
+      "bytes": 107223,
+      "sha256": "1d2f0b6989676b5a610099c6c17bf3829586db6b8300b69688e6288b8257e9eb"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20140319ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20140319ep.htm",
+      "bytes": 114611,
+      "sha256": "26d339f3fb37b93c1ce16b084f022e07288fb65d0c3d0c38e4f91ef28dc56a61"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20140319.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20140319.htm",
+      "bytes": 82825,
+      "sha256": "c79a16761b77496e581fc7a9b17f2f67a9b3ebfc75997ccda9df5f8c4bd41935"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20140319.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20140319.htm",
+      "bytes": 103989,
+      "sha256": "3abe06f022d75f42b1ff99e28b712eee17ce80a9fcb3fa16ad012c75fc498042"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20140618ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20140618ep.htm",
+      "bytes": 117224,
+      "sha256": "c85b25afaa91dbe206dc2bc333185e404459454d91e0021338f11fccc2d9ddb8"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20140618.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20140618.htm",
+      "bytes": 82814,
+      "sha256": "8491f5e8df5f80f4e53f1772974931f73129dc686d17207d128ddf0a73e448a8"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20140618.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20140618.htm",
+      "bytes": 103939,
+      "sha256": "e8388aa422d532f6a609da6e1facf2c72a6decbb5d3ef5fed89ac62941cbfd8b"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20140917ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20140917ep.htm",
+      "bytes": 119071,
+      "sha256": "f74281fea1143400e46699e76957dba734f507d1e461db0d6789df66ddf46fe9"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20140917.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20140917.htm",
+      "bytes": 83034,
+      "sha256": "58dccae515e0543866d41f68ab2be02ffe0a893a6e9ecc24732745fcff2f2ac0"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20140917.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20140917.htm",
+      "bytes": 112421,
+      "sha256": "4f18dc61790ee11db11d28aa6fbbba3911b7ab2d4ac2daf2437a63ff001ad74f"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20141217ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20141217ep.htm",
+      "bytes": 120685,
+      "sha256": "812c84ef134ab261298cd2431ed763730052f6f8eb175bfb1b21d23e5c6035f2"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20141217.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20141217.htm",
+      "bytes": 82845,
+      "sha256": "2f37c19307f1008212ca47425141c4a1124c4306f0656ac8e651e80a26a5b8b0"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20141217.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20141217.htm",
+      "bytes": 111982,
+      "sha256": "b6817e256d82029a08817e3fa33166ff5b5dc8bb9ca74f9b718b136c0450e4f3"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20150318ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20150318ep.htm",
+      "bytes": 118901,
+      "sha256": "93678330802c7e380c43145aaf27f3c00c0f258edd77e6ce673fcd554531c757"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20150318.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20150318.htm",
+      "bytes": 82825,
+      "sha256": "c4f24fb0bad25ebe95651cd38b59f2596a0817ef6b0a7d45f8f0888b1b38ee19"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20150318.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20150318.htm",
+      "bytes": 108031,
+      "sha256": "c860bc8c60efe17904e9ac60ce59b411a21ae1a6ddf778e2bf6344cdc601113c"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20150617ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20150617ep.htm",
+      "bytes": 118328,
+      "sha256": "9fcca7254b636d4943d4c70ec29af29faba9cd4081d75e932eb26ea7ddb27e22"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20150617.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20150617.htm",
+      "bytes": 82818,
+      "sha256": "56b9358632b8805e87c7b4e918f70688b0e56bab01e1255e439cdf55d40723b3"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20150617.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20150617.htm",
+      "bytes": 108003,
+      "sha256": "a48249508b3df3bdb3d10cb688b39c4efdec1d0b33ea2c2db65e0bdb5dbc5023"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20150917ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20150917ep.htm",
+      "bytes": 128264,
+      "sha256": "ac5f66bf93598e1d01b4028d8675f9b139148ef9ff8a759b58dff4c107cc6203"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20150917.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20150917.htm",
+      "bytes": 82851,
+      "sha256": "133997af034d0216e2cdad35c77892a3ffa0f9ce542e33faed9ad398f662bbaf"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20150917.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20150917.htm",
+      "bytes": 121234,
+      "sha256": "13f76dbb20763295a58a085e617fa99183391d2f3a7ed9163306f32b00e5c458"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20151216ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20151216ep.htm",
+      "bytes": 125497,
+      "sha256": "d679f8885559830878ff6b3f794fbd4ef174c374694ba93f886d2fb1896958bf"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20151216.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20151216.htm",
+      "bytes": 83169,
+      "sha256": "e7cc50120632f3af64c9f6cd8d167c6790ba6be62131d808f2b45626284a669f"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20151216.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20151216.htm",
+      "bytes": 119306,
+      "sha256": "2ef0b3649332050ec303474903791912c7914c47e24b0f1f2f3b2dd8710ddad3"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20160316ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20160316ep.htm",
+      "bytes": 123227,
+      "sha256": "be78c3413e775d839fd3bee5ae1c922e15f4489d5a287f76d575bf448725e717"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20160316.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20160316.htm",
+      "bytes": 83154,
+      "sha256": "6eb85a3573e2e1234ef177c84b08174ed193d45c755a72c6b93ad57f8735a5df"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20160316.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20160316.htm",
+      "bytes": 114047,
+      "sha256": "f919554c97787ed626a37307cbf95c2e81b24d82090e315f46089c7e746d587e"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20160615ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20160615ep.htm",
+      "bytes": 121125,
+      "sha256": "38258aa4c5aa28b2dbc12f464b8703e28d198c3646867ee2e8796595a70e2007"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20160615.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20160615.htm",
+      "bytes": 83146,
+      "sha256": "88ba92865a401ee9ff462fe6ad385638be685534242d6994017a130fb8fa3ea8"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20160615.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20160615.htm",
+      "bytes": 113675,
+      "sha256": "e43ff65eccdf1584450dfa2bc3dbb3daf59fe2eafcbb0c503610a390b0bf9d30"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20160921ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20160921ep.htm",
+      "bytes": 125684,
+      "sha256": "821f9c2fc1a937b8420dce68a6f0a048c549a7272709d63a92e39bc68aa97bc8"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20160921.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20160921.htm",
+      "bytes": 83176,
+      "sha256": "168d06ed8716a0416253c744ec1ad20925edcbc4a62160510ffbdb7a17869e89"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20160921.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20160921.htm",
+      "bytes": 119057,
+      "sha256": "acb5f61f6087f7f4ceb1503a5da105188ed517dfbf6dbc4e633a551c5cdcd8c9"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20161214ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20161214ep.htm",
+      "bytes": 125170,
+      "sha256": "5e92f9b98214c9b0ad7d840da313b37fb8c3f26f51918a2d2b7fb9c14a7d44b6"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20161214.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20161214.htm",
+      "bytes": 83168,
+      "sha256": "c946dd548fa214205f76d60e7bc74da750f7296a85cb7b10fffd0067c8f29214"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20161214.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20161214.htm",
+      "bytes": 119410,
+      "sha256": "494052647b6775b6d814abadd6c34bb2185fe71edc7952c88ba375d68a3f29ab"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20170315ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20170315ep.htm",
+      "bytes": 137732,
+      "sha256": "b24751684c13f0377e280e35aae145f25b706628c3a19371456ea285db4a1e0e"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20170315.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20170315.htm",
+      "bytes": 83111,
+      "sha256": "7b6ad0b8da1f767524e83f80aff5abe06ad4f92945216447e20c7ff1ee374a01"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20170315.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20170315.htm",
+      "bytes": 114178,
+      "sha256": "3afc66042087efa79357e466d4c5216780f47a0f5e2ff9b5fa434f0b2df707ef"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20170614ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20170614ep.htm",
+      "bytes": 136288,
+      "sha256": "ad3b566c6802f8448ab40064c4815ecffc07bae7d262f4b281813a6dc0a225fd"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20170614.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20170614.htm",
+      "bytes": 83296,
+      "sha256": "57c13bf27e2cec5cb475cfaa40aedb8dcf775c484d0540592a163a7709b04ec9"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20170614.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20170614.htm",
+      "bytes": 112044,
+      "sha256": "0c09e14434916bacc5c6c9a833982739bc57c247f89ab420871c1a39cf15b40f"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20170920ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20170920ep.htm",
+      "bytes": 138938,
+      "sha256": "1a2705002965cf40ae67299ae4aa8d3dc9fa3bdc463e12ca1cfbc1b5380062b2"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20170920.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20170920.htm",
+      "bytes": 83145,
+      "sha256": "93a55e8943baaf15861f75e77223e1656671975d5c030a96e1c36f9d3764c8b5"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20170920.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20170920.htm",
+      "bytes": 116712,
+      "sha256": "e575966ce49b1ec4cd87a5f36aed8501cbf984adc8e5b405ae1fb3395068dcf0"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20171213ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20171213ep.htm",
+      "bytes": 135294,
+      "sha256": "01b69d87a6d1b7b87eace8360b0b54b5e40c2b8915be72355c34377b0a10d951"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20171213.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20171213.htm",
+      "bytes": 83127,
+      "sha256": "68ff6f901881bc32cedc5b48ab9804fc07afdc42985fbbbaaefeea3a42127f95"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20171213.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20171213.htm",
+      "bytes": 117037,
+      "sha256": "66f2266e20ceaddf2700943232909881499dae22bfa77bea5cea1c09d9fc7a18"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20180321ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20180321ep.htm",
+      "bytes": 132697,
+      "sha256": "5600be602e9952849ef10907e6be78c2ed00f92d797f7b6361841d9ecb342232"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20180321.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20180321.htm",
+      "bytes": 83101,
+      "sha256": "cc468a1662aed8b79ee43a1f69c295a2b683157886f31e852305fd79227fb262"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20180321.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20180321.htm",
+      "bytes": 114712,
+      "sha256": "bdd660716bbf7840a987e463294481924f01c00e024c7c32693c9f328c7d04ea"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20180613ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20180613ep.htm",
+      "bytes": 131181,
+      "sha256": "57b0fafa25701781b1142e4be5873628e04ded28188797d27c6e0cb854fc1fb7"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20180613.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20180613.htm",
+      "bytes": 83092,
+      "sha256": "84bcf3d0005466f8a269a3e0890110e164002d8535fba3b3e84d4a9484811e0b"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20180613.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20180613.htm",
+      "bytes": 112852,
+      "sha256": "ac79f839605f1fef7709372bbdc8b51471c2c94f0115acf4d90b7dee064c0da9"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20180926ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20180926ep.htm",
+      "bytes": 133833,
+      "sha256": "8b59acfdae89e80fbc87d76f09f80f3731a8bb49c68b3299c94b52cdaf950e82"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20180926.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20180926.htm",
+      "bytes": 83178,
+      "sha256": "e5b444ba60ec96475168521ef9331613b0fd8668068e58217eb93cc1f9c41d1e"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20180926.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20180926.htm",
+      "bytes": 121083,
+      "sha256": "8d356700b888b1f943810cafa88ca647e8a6e8ecfd52e3909725e99050c790e4"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20181219ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20181219ep.htm",
+      "bytes": 133875,
+      "sha256": "2da7fe5af7b634dcb816614e28e9345e3f69c76ae3ffccbc3659d145f69e3af4"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20181219.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20181219.htm",
+      "bytes": 83170,
+      "sha256": "08a179ba810bc81950c456f16049029110bf8715682182f27a2199af7d3af7a2"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20181219.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20181219.htm",
+      "bytes": 120726,
+      "sha256": "4d4962545897d1da148c27333087d5c3b84c96b6a4b44f93925cd8b2f079ac66"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20190320ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20190320ep.htm",
+      "bytes": 129255,
+      "sha256": "2211dc340b7a922f782494af1caaf88dcee6a05953e7cda48aeca9c848e960cb"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20190320.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20190320.htm",
+      "bytes": 83330,
+      "sha256": "d83c45c46b3655ddda24440666675c245dbf03db2dbcbd2852527f4e19695b10"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20190320.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20190320.htm",
+      "bytes": 114217,
+      "sha256": "8c0bbe9a10fc6daaf7f301657b33e655be74d9ffb023eeb86d020cd322c9a992"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20190619ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20190619ep.htm",
+      "bytes": 131257,
+      "sha256": "8e826fe76cdbbb75c3ae175459b2aeabffbd15569f9bb69012dbb21593957b16"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20190619.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20190619.htm",
+      "bytes": 83135,
+      "sha256": "e1aa387f8346b8cd310e0acf4a72a783ec4204bdf6ec1e5046da12c418e93f0b"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20190619.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20190619.htm",
+      "bytes": 114581,
+      "sha256": "8ae107f54e89f2c6fb40ba650807dc6a0caa25c59b75eb532423be98e7264a46"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20190918ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20190918ep.htm",
+      "bytes": 134098,
+      "sha256": "2a05c8a332cecda2aed0d595af90b7e63f07164b1dc7a5ebfc677de357a17c3c"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20190918.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20190918.htm",
+      "bytes": 83178,
+      "sha256": "a1fe3a663329a74e62fa49ad45b5ef6edea2a9e51181f156280dfc217970ee6d"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20190918.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20190918.htm",
+      "bytes": 118923,
+      "sha256": "e7dd5521d9dc89caf97daef522b8313a554481ae2133f1eab0a82bce96a2ac06"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20191211ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20191211ep.htm",
+      "bytes": 131147,
+      "sha256": "20df108cadecb035cd86e4c7386423be1402e3bf30cd89e07a7800e53cf70a2b"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20191211.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20191211.htm",
+      "bytes": 83127,
+      "sha256": "b21882f07b847cf7218fbaedea52eb36e73c5f683b694c794a519cc02c2e17d3"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20191211.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20191211.htm",
+      "bytes": 116355,
+      "sha256": "ceb08e2375bf49cfd9ed183a94cc66c29b31ece9584fc1edb12da7f3f499d2df"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20200610ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20200610ep.htm",
+      "bytes": 118554,
+      "sha256": "dabcb913cd1ae44876fa44e6f5631fbd0c9d3fb1b934c527499a989ccb854d6c"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20200610.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20200610.htm",
+      "bytes": 83088,
+      "sha256": "969a5e667b860ae289a7b40cd2dbbaa85cbead00d54cc396554f13fe89ffc83a"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20200610.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20200610.htm",
+      "bytes": 114440,
+      "sha256": "8fa22c92cec8b78e9a155ac91cdaf28300369e773bbd0fdd73f0d00b25f7f186"
+    },
+    {
+      "file": "minutes-sep/fomcminutes20200916ep.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20200916ep.htm",
+      "bytes": 118864,
+      "sha256": "3d6fc001a3d6e8e97ff0aff8b3faef6fe7a4c0a4b57e81ccc9cf2c2914aa5af4"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20200916.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20200916.htm",
+      "bytes": 83135,
+      "sha256": "27200610d880922b5dabfec6f261a9c8e9cd2d4ea78cff370946f9251f8e2cb8"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20200916.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20200916.htm",
+      "bytes": 123213,
+      "sha256": "8e1f58174d12d4104476b4ad980413297b9859916b49b7f5accf8cfcd1c7c16c"
+    },
+    {
+      "file": "index/presconf/fomcpresconf20201216.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20201216.htm",
+      "bytes": 83127,
+      "sha256": "f5cf3335896f2be9a10099bd6ff6d482fe8e9ef63a28970739ec42e13c5c72d5"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20201216.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20201216.htm",
+      "bytes": 268746,
+      "sha256": "f224221d562da6e9e479296e284b3397ff76925bf90ce75e1a78196e0d6e6369"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20210317.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20210317.htm",
+      "bytes": 234220,
+      "sha256": "5ee41e82f8a15ce449550f42ce2c296ac5ad066a04a5b17a1a1ef59150b073f8"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20210616.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20210616.htm",
+      "bytes": 238549,
+      "sha256": "c1ef3ca1f3e4dd8d14256d3f6e81f6dba2239c77948a3f042b75a42b3b0ee874"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20210922.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20210922.htm",
+      "bytes": 251260,
+      "sha256": "01e450d986f1d59002cab14d8265dbdd784aadcbc081616ffce55b07ac7d6403"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20211215.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20211215.htm",
+      "bytes": 256990,
+      "sha256": "95d83aaeb13e0ce624e5606c7f8df25e530634e2b7a249b616a979bc0d082ef3"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20220316.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtable20220316.htm",
+      "bytes": 236321,
+      "sha256": "b96b130ba02ebd599489abc24d78be6eecf503879944d148c4bbf11e0050cf56"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20220615.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20220615.htm",
+      "bytes": 237048,
+      "sha256": "6a56438bb68276be8b4faa5d7cd28fde334431b921bfe0084e0baab5c3f0ef80"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20220921.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20220921.htm",
+      "bytes": 250345,
+      "sha256": "024ad9cac8438307b93c77995e52284e29e2ba719e205932ad67473d27307ac9"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20221214.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20221214.htm",
+      "bytes": 260502,
+      "sha256": "632a24987bd6d93961e34ca12b81d2d330c4a5ff2387bd94aeea723e0402db0e"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20230322.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20230322.htm",
+      "bytes": 241287,
+      "sha256": "a393a5964496df70508e74d861fd5fe7b0f246c888c92a4e998149e0d91c8ab8"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20230614.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20230614.htm",
+      "bytes": 242817,
+      "sha256": "98cf5461a11c1939f8cb519bea35dfd61a45777d2aa210dfa1b95ecbec761b02"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20230920.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20230920.htm",
+      "bytes": 251528,
+      "sha256": "9fb752f5563470acb697b78eb473d4984e6049afcf1a74baaf13c911878ba692"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20231213.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20231213.htm",
+      "bytes": 250974,
+      "sha256": "c594d7daa3aaf9058f14380994badb9e0bdf29a35080d2527f665cb12293c7a2"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20240320.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20240320.htm",
+      "bytes": 234094,
+      "sha256": "1958b91e80328eccdb523948870c0f962bddb5d2f96409081f0e275338bb7d56"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20240612.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20240612.htm",
+      "bytes": 231847,
+      "sha256": "92b334a336bca9df3fbf4bf37f4865f79d7ccdc07d8e5a76621ff230749c3f99"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20240918.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20240918.htm",
+      "bytes": 240294,
+      "sha256": "ad01ca51724daeb6fd1f1e225432613a0dcc3a780f4837b17af3c08add333680"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20241218.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20241218.htm",
+      "bytes": 242312,
+      "sha256": "f17c1c78f076cd82966135a9e38d26664b8e98281e73da8564eee19878498cbd"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20250319.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20250319.htm",
+      "bytes": 231830,
+      "sha256": "1bfb31c4e4cba61b006430a0d4a9badc5f3033949a3e30202e1c4ebb1dc02658"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20250618.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20250618.htm",
+      "bytes": 232398,
+      "sha256": "e29f430d8979dc5044b13c825e3c24105bd142f543b805ddbf8dd739d35d5dcb"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20250917.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20250917.htm",
+      "bytes": 241271,
+      "sha256": "3f10828edd7f766ee3d44fc503e2815be6b7039a83b636c2f371cab093c99a0a"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20251210.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20251210.htm",
+      "bytes": 242626,
+      "sha256": "35a6daaa3f2129d70b076fb5d433409e425e065429f68254a1a3baefdec323ba"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20260318.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260318.htm",
+      "bytes": 229707,
+      "sha256": "b7d668d7134e6b42d7ffe215316a099ba680dcc364d2ed5ad982d85110a34852"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20260617.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+      "bytes": 233016,
+      "sha256": "e1a816f28158d5ff51624ea4852d40d75b68c276abaf2002def1c91a58ac4308"
+    },
+    {
+      "file": "projtabl/fomcprojtabl20260916.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "bytes": 241407,
+      "sha256": "de04c2d68e0e6f53b0a33b911e8dc9046c920dc4669986741dde49ced5bfab35"
+    }
+  ]
+}
