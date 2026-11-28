@@ -1,7 +1,7 @@
 {
   "name": "fed-economic-projections",
   "title": "Federal Reserve FOMC Summary of Economic Projections, 2007-2026 (including the dot plot)",
-  "description": "Every Summary of Economic Projections (SEP) published by the Federal Reserve's Federal Open Market Committee (FOMC), from October 2007 to September 2026 (76 releases). Two tables: the median (from September 2015), central tendency and range of participants' projections for real GDP growth, the unemployment rate, PCE inflation, core PCE inflation and (from September 2015) the federal funds rate, by projection year and longer run; and the 'dot plot', the number of participants projecting each federal funds rate level for each year (January 2012 on). All values are percent.",
+  "description": "Every Summary of Economic Projections (SEP) published by the Federal Reserve's Federal Open Market Committee (FOMC), from October 2007 to September 2026 (76 releases). Two tables: the median (from September 2015), central tendency and range of participants' projections for real GDP growth, the unemployment rate, PCE inflation, core PCE inflation and (from September 2015) the federal funds rate, by projection year and longer run; and the 'dot plot', the number of participants projecting each federal funds rate level for each year (January 2012 on). Economic projections and rate levels are percentages; participants are counts.",
   "status": "structured",
   "version": "2026.9.0",
   "licenses": [
@@ -129,7 +129,7 @@
           {
             "name": "rate",
             "type": "number",
-            "description": "Federal funds rate, percent: each participant's appropriate midpoint of the target range or target level (from 2012 to mid-2015 the Board's chart shows the year-end target rounded to the nearest 1/4 percent). Only levels with at least one participant are listed."
+            "description": "Federal funds rate, percent: each participant's appropriate midpoint of the target range or target level (from January 2012 to June 2014 the Board's chart shows the year-end target rounded to the nearest 1/4 percent; from September 2014, the midpoint rounded to the nearest 1/8 percent). Only levels with at least one participant are listed."
           },
           {
             "name": "participants",
