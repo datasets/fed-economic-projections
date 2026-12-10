@@ -1,3 +1,7 @@
+FOMC projections for GDP growth, unemployment, inflation and interest rates, plus dot-plot counts, from 76 releases dated October 2007–September 2026. Frozen snapshot; December 2026 is not included.
+
+## Coverage and sources
+
 What the Federal Reserve's policymakers expected for the US economy and interest rates, from every Summary of Economic Projections (SEP) published by the Federal Open Market Committee (FOMC): 76 releases, from October 2007 to September 2026. For each release it gives the median, central tendency and range of the participants' projections for real GDP growth, the unemployment rate, PCE inflation, core PCE inflation and the federal funds rate, for each projection year and the longer run, plus the "dot plot" (how many participants put the funds rate at each level). Economic projections and rate levels are percentages; participants are counts. Source: the Board of Governors of the Federal Reserve System.
 
 This is a frozen snapshot, taken on 2026-11-28, of every SEP up to and including 16 September 2026. The next SEP is due on 9 December 2026 and is not included.

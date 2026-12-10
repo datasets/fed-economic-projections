@@ -1,7 +1,7 @@
 {
   "name": "fed-economic-projections",
-  "title": "Federal Reserve FOMC Summary of Economic Projections, 2007-2026 (including the dot plot)",
-  "description": "Every Summary of Economic Projections (SEP) published by the Federal Reserve's Federal Open Market Committee (FOMC), from October 2007 to September 2026 (76 releases). Two tables: the median (from September 2015), central tendency and range of participants' projections for real GDP growth, the unemployment rate, PCE inflation, core PCE inflation and (from September 2015) the federal funds rate, by projection year and longer run; and the 'dot plot', the number of participants projecting each federal funds rate level for each year (January 2012 on). Economic projections and rate levels are percentages; participants are counts.",
+  "title": "Federal Reserve Economic Projections and Dot Plots, 2007–2026",
+  "description": "FOMC projections for GDP growth, unemployment, inflation and interest rates, plus dot-plot counts, from 76 releases dated October 2007–September 2026. Frozen snapshot; December 2026 is not included.",
   "status": "structured",
   "version": "2026.9.0",
   "licenses": [
