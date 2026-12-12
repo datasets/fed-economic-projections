@@ -1,4 +1,4 @@
-FOMC projections for GDP growth, unemployment, inflation and interest rates, plus dot-plot counts, from 76 releases dated October 2007–September 2026. Frozen snapshot; December 2026 is not included.
+As late as September 2021, the Fed's policymakers expected interest rates to stay near zero through 2022; by the end of 2022 they were above 4%. Every set of economic projections the US Federal Reserve has published since 2007, for growth, unemployment, inflation and interest rates, with the dot plots.
 
 ## Coverage and sources
 

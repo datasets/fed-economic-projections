@@ -1,7 +1,7 @@
 {
   "name": "fed-economic-projections",
-  "title": "Federal Reserve Economic Projections and Dot Plots, 2007–2026",
-  "description": "FOMC projections for GDP growth, unemployment, inflation and interest rates, plus dot-plot counts, from 76 releases dated October 2007–September 2026. Frozen snapshot; December 2026 is not included.",
+  "title": "Federal Reserve Economic Projections and Dot Plots",
+  "description": "As late as September 2021, the Fed's policymakers expected interest rates to stay near zero through 2022; by the end of 2022 they were above 4%. Every set of economic projections the US Federal Reserve has published since 2007, for growth, unemployment, inflation and interest rates, with the dot plots.",
   "status": "structured",
   "version": "2026.9.0",
   "licenses": [
@@ -148,7 +148,7 @@
   "views": [
     {
       "name": "funds-rate-path-chart",
-      "title": "How the median projection for the end-of-year federal funds rate moved, end-2022 and end-2023 (percent)",
+      "title": "In 2021 the Fed expected rates near zero through 2022; they ended the year above 4%",
       "resources": [
         "projections"
       ],
@@ -159,52 +159,79 @@
         "transform": [
           {
             "filter": "datum.variable == 'federal_funds_rate' && (datum.period == '2022' || datum.period == '2023')"
+          },
+          {
+            "calculate": "'End of ' + datum.period",
+            "as": "Rate at"
           }
         ],
         "mark": {
-          "type": "line",
-          "point": true
+          "type": "line"
         },
         "encoding": {
           "x": {
             "field": "sep_date",
             "type": "temporal",
             "axis": {
-              "title": "SEP date"
+              "title": "Date of projection",
+              "format": "%Y",
+              "tickCount": {
+                "interval": "year",
+                "step": 1
+              }
             }
           },
           "y": {
             "field": "median",
             "type": "quantitative",
             "axis": {
-              "title": "Median projection, percent"
+              "title": "Projected federal funds rate, %"
             }
           },
           "color": {
-            "field": "period",
+            "field": "Rate at",
             "type": "nominal",
-            "title": "Year-end"
+            "title": "Projected rate at",
+            "scale": {
+              "domain": [
+                "End of 2022",
+                "End of 2023"
+              ],
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            },
+            "legend": {
+              "orient": "top-left"
+            }
           },
           "tooltip": [
             {
               "field": "sep_date",
-              "type": "temporal"
+              "type": "temporal",
+              "format": "%d %b %Y",
+              "title": "Projection date"
             },
             {
-              "field": "period"
+              "field": "Rate at"
             },
             {
-              "field": "median"
+              "field": "median",
+              "title": "Median, %"
             },
             {
-              "field": "range_low"
+              "field": "range_low",
+              "title": "Lowest, %"
             },
             {
-              "field": "range_high"
+              "field": "range_high",
+              "title": "Highest, %"
             }
           ]
         }
-      }
+      },
+      "description": "Median projection of Fed policymakers for the federal funds rate at the end of 2022 and of 2023, at each quarterly projection date."
     }
   ]
 }
